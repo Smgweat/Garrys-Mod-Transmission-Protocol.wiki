@@ -1,4 +1,3 @@
-# Word
 
 The word is the smallest unit of data that can be transmitted. Packets are strings of words which encode specific information.
 
