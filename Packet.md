@@ -10,3 +10,8 @@ The packet is used to transfer things such as a string, an array of vectors, or 
 Type Number: 0x00
 
 Body: One int, for specifying how many packets the connection will transfer
+
+##Connection Acceptation
+Type Number: 0x01
+
+Body: One int mirroring the value of the request's int
