@@ -1,0 +1,1 @@
+The standard wire radio setup uses two channels, one for data and one for clock. The only requirement for the clock line is that it switches state (low/high) regularly. Transmittals are executed on the rising edge of the clock, and receptions are executed on the falling edge. The use of state changes means that each transmittal and reception occurs on time, without desyncing.
